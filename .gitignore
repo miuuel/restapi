@@ -1,0 +1,32 @@
+The `.gitignore` file tells Git which files should **never** be committed to the repository
+(compiled files, local IDE settings, and sensitive data such as passwords or keys).
+
+# Build and Target files
+/target/
+/build/
+*.class
+*.jar
+*.war
+
+# IDE configuration files
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+*.factorypath
+.vscode/
+
+# Logs and local databases
+*.log
+*.sqlite
+
+# Local configuration files or secrets
+*.env
+*.ini
+application-local.properties
+/conf/config.ini
+
+# Operating system files
+.DS_Store
+Thumbs.db
